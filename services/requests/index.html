@@ -53,7 +53,7 @@
           <dt>„Wir brauchen ISO 27001 oder PCI DSS.“</dt>
           <dd>Ich bereite Zertifizierung und Audits vor und bin Ansprechpartner für die Prüfer.
             <details>
-              <summary>So gehe ich vor</summary>
+              <summary>Vorgehen</summary>
               <ol>
                 <li><strong>Gap-Analyse:</strong> Ich vergleiche Ihre aktuelle Situation mit den Anforderungen der Norm, beginnend mit dem Geltungsbereich: Für welche Systeme und Prozesse gilt die Norm? Mit Ihnen stimme ich einen priorisierten Plan ab, um die Lücken zu schließen.</li>
                 <li><strong>ISMS und Richtlinien:</strong> Ich baue Managementsystem und Richtlinien gemeinsam mit Geschäftsleitung und Fachbereichen auf, sodass sie zu den tatsächlichen Abläufen Ihres Unternehmens passen.</li>
@@ -66,7 +66,7 @@
           <dt>„Ist unsere AWS-Umgebung sicher?“</dt>
           <dd>Ich prüfe Kontenstruktur, Berechtigungen und Logging und verankere Sicherheit in der Entwicklung.
             <details>
-              <summary>So gehe ich vor</summary>
+              <summary>Vorgehen</summary>
               <ol>
                 <li><strong>Bestandsaufnahme:</strong> Mit den Werkzeugen von AWS selbst, etwa AWS Security Hub CSPM, messe ich Ihre Umgebung über alle Konten hinweg an anerkannten Standards wie den AWS Foundational Security Best Practices, dem CIS AWS Foundations Benchmark, NIST SP 800-53 oder NIST SP 800-171.</li>
                 <li><strong>Prozess für Findings:</strong> Ich richte einen Prozess ein, in dem Findings nach Risiko priorisiert, Verantwortlichen zugeordnet und bis zum Abschluss verfolgt werden. Bewusst akzeptierte Risiken werden dokumentiert.</li>
@@ -77,11 +77,44 @@
             </details>
           </dd>
           <dt>„Wir führen KI-Funktionen oder Agenten ein. Ist das sicher?“</dt>
-          <dd>Ich prüfe KI-Systeme vor dem Produktivgang, schütze sie vor Prompt Injection und lege Regeln fest, wie Mitarbeitende KI-Werkzeuge nutzen.</dd>
+          <dd>Ich prüfe KI-Systeme vor dem Produktivgang, schütze sie vor Prompt Injection und lege Regeln fest, wie Mitarbeitende KI-Werkzeuge nutzen.
+            <details>
+              <summary>Vorgehen</summary>
+              <ol>
+                <li><strong>Sichere Softwareentwicklung:</strong> KI-Funktionen und Agenten durchlaufen denselben sicheren Softwareentwicklungsprozess (SSDLC) wie jede andere Software, vom Design-Review bis zu Sicherheitstests vor dem Produktivgang.</li>
+                <li><strong>Risiko verstehen:</strong> Ich kläre, auf welche Daten das System zugreift, welche Werkzeuge und Aktionen es auslösen kann und was passiert, wenn es manipuliert wird oder Fehler macht.</li>
+                <li><strong>Bedrohungsmodellierung:</strong> Ich modelliere die Angriffe, die speziell KI-Systeme betreffen, etwa Prompt Injection, Datenabfluss und den Missbrauch von Werkzeugen, und lege Gegenmaßnahmen fest.</li>
+                <li><strong>Die „Lethal Trifecta“ verhindern:</strong> Kein Agent darf alle drei Eigenschaften zugleich haben: Zugriff auf vertrauliche Daten, Kontakt mit nicht vertrauenswürdigen Inhalten und die Möglichkeit, nach außen zu kommunizieren. Zusammen erlauben sie einem Angreifer, mit einer einzigen eingeschleusten Anweisung Daten abzuziehen.</li>
+              </ol>
+              <p><em>Ihr Ergebnis:</em> KI-Funktionen, die mit bekannten und kontrollierten Risiken live gehen, ein Bedrohungsmodell, mit dem Ihre Entwickler arbeiten können, und Agenten, bei denen eine einzelne manipulierte Eingabe nicht zum Datenabfluss führt.</p>
+            </details>
+          </dd>
           <dt>„Kann KI unsere Abwehr stärken?“</dt>
-          <dd>Ich baue KI-gestützte Abwehr auf allen Ebenen auf: am Perimeter, in der Tiefe über Systeme und Cloud hinweg und in der sicheren Softwareentwicklung.</dd>
+          <dd>Ich baue KI-gestützte Abwehr auf allen Ebenen auf: am Perimeter, in der Tiefe über Systeme und Cloud hinweg und in der sicheren Softwareentwicklung.
+            <details>
+              <summary>Vorgehen</summary>
+              <ol>
+                <li><strong>Erkennung:</strong> KI-gestützte Log-Analyse im SIEM erkennt Muster und Bedrohungen über Systeme und Cloud hinweg, die festen Regeln entgehen.</li>
+                <li><strong>Bedrohungsanalyse:</strong> KI wertet Bedrohungsinformationen aus und bewertet, welche Angriffe und Schwachstellen für Ihre Umgebung tatsächlich relevant sind.</li>
+                <li><strong>Schnelles Patchen:</strong> KI hilft, Schwachstellen zu priorisieren und Korrekturen vorzubereiten und zu testen, sodass die Zeit zwischen Bekanntwerden und Behebung schrumpft.</li>
+                <li><strong>Incident Response:</strong> KI unterstützt bei Einordnung, Untersuchung und Berichten zu Sicherheitsvorfällen. Die Entscheidungen treffen Menschen.</li>
+              </ol>
+              <p><em>Ihr Ergebnis:</em> Angriffe werden früher erkannt, Schwachstellen schneller geschlossen und Vorfälle schneller bearbeitet, sodass Ihre Abwehr mit automatisierten Angreifern Schritt hält und Ihr Team die Kontrolle behält.</p>
+            </details>
+          </dd>
           <dt>„Wie erfüllen wir DORA und NIS2?“</dt>
-          <dd>Ich baue auf Ihren bestehenden Sicherheits- und Compliance-Prozessen auf, statt bei null anzufangen, und arbeite dabei eng mit Ihrer Rechtsberatung zusammen.</dd>
+          <dd>Ich baue auf Ihren bestehenden Sicherheits- und Compliance-Prozessen auf, statt bei null anzufangen, und arbeite dabei eng mit Ihrer Rechtsberatung zusammen.
+            <details>
+              <summary>Vorgehen</summary>
+              <ol>
+                <li><strong>Betroffenheit klären:</strong> Gemeinsam mit Ihrer Rechtsberatung kläre ich, ob und in welchem Umfang DORA oder NIS2 für Ihr Unternehmen gilt.</li>
+                <li><strong>Gap-Analyse:</strong> Ich vergleiche Ihre bestehenden Richtlinien und Prozesse mit den Anforderungen. Was funktioniert, bleibt; geschlossen werden nur die Lücken.</li>
+                <li><strong>Lücken schließen:</strong> Typisch sind die Meldung von Sicherheitsvorfällen an Behörden innerhalb fester Fristen, das Risikomanagement für IT-Dienstleister, Tests der Widerstandsfähigkeit sowie die Freigabe der Maßnahmen durch die Geschäftsleitung und deren eigene Schulung.</li>
+                <li><strong>Nachweise aktuell halten:</strong> Ich richte Abläufe ein, mit denen Sie die Umsetzung gegenüber der Aufsicht jederzeit belegen können.</li>
+              </ol>
+              <p><em>Ihr Ergebnis:</em> Klarheit, welche Pflichten für Sie gelten, ein Plan, der auf Vorhandenem aufbaut, und Nachweise, die einer Prüfung durch die Aufsicht standhalten.</p>
+            </details>
+          </dd>
           <dt>„Wir hatten einen Sicherheitsvorfall. Wo stehen wir jetzt?“</dt>
           <dd>Ich bewerte die Lage nach dem Vorfall unabhängig und erstelle einen priorisierten Plan, um die Lücken zu schließen.</dd>
           <dt>„Wir wissen nicht, ob wir ein Sicherheitsproblem haben.“</dt>
@@ -99,7 +132,7 @@
           <dt>“We need ISO 27001 or PCI DSS.”</dt>
           <dd>Preparing for certification and audits, and acting as the contact for auditors.
             <details>
-              <summary>How I approach it</summary>
+              <summary>Approach</summary>
               <ol>
                 <li><strong>Gap analysis:</strong> compare your current situation with the requirements of the standard, starting with the scope: which systems and processes the standard applies to. Then agree on a prioritized plan to close the gaps.</li>
                 <li><strong>ISMS and policy framework:</strong> build the management system and policies together with management and your departments, so they fit how your company actually works.</li>
@@ -112,7 +145,7 @@
           <dt>“Is our AWS setup secure?”</dt>
           <dd>Reviewing account structure, access management and logging, and building security into development.
             <details>
-              <summary>How I approach it</summary>
+              <summary>Approach</summary>
               <ol>
                 <li><strong>Baseline:</strong> use AWS’s own tooling, such as AWS Security Hub CSPM, to measure your environment across all accounts against recognized standards like the AWS Foundational Security Best Practices, the CIS AWS Foundations Benchmark, NIST SP 800-53 or NIST SP 800-171.</li>
                 <li><strong>Findings process:</strong> set up a process that prioritizes findings by risk, assigns owners and tracks them until they are closed. Risks you decide to accept are documented.</li>
@@ -123,11 +156,44 @@
             </details>
           </dd>
           <dt>“We’re launching AI features or agents. Is that safe?”</dt>
-          <dd>Assessing AI systems before go-live, defending against prompt injection, and setting rules for how staff use AI tools.</dd>
+          <dd>Assessing AI systems before go-live, defending against prompt injection, and setting rules for how staff use AI tools.
+            <details>
+              <summary>Approach</summary>
+              <ol>
+                <li><strong>Secure development lifecycle:</strong> AI features and agents go through the same secure software development lifecycle (SSDLC) as any other software, from design review to security testing before go-live.</li>
+                <li><strong>Understand the risk:</strong> establish which data the system can access, which tools and actions it can trigger, and what happens if it is manipulated or makes mistakes.</li>
+                <li><strong>Threat modeling:</strong> model the attacks specific to AI systems, such as prompt injection, data leakage and misuse of tools, and define controls against them.</li>
+                <li><strong>Prevent the lethal trifecta:</strong> no agent should combine all three of access to private data, exposure to untrusted content and the ability to communicate externally. Together, they let an attacker steal data with a single injected instruction.</li>
+              </ol>
+              <p><em>What you get:</em> AI features that go live with known and controlled risks, a threat model your developers can work with, and agents designed so that a single manipulated input cannot leak your data.</p>
+            </details>
+          </dd>
           <dt>“Can AI make our defenses stronger?”</dt>
-          <dd>Building AI-powered defenses at every layer: at the perimeter, in depth across systems and cloud, and inside secure software development.</dd>
+          <dd>Building AI-powered defenses at every layer: at the perimeter, in depth across systems and cloud, and inside secure software development.
+            <details>
+              <summary>Approach</summary>
+              <ol>
+                <li><strong>Detection:</strong> AI-supported log analysis in the SIEM recognizes patterns and threats across systems and cloud that fixed rules miss.</li>
+                <li><strong>Threat analysis:</strong> AI processes threat intelligence and assesses which attacks and vulnerabilities actually matter for your environment.</li>
+                <li><strong>Rapid patching:</strong> AI helps prioritize vulnerabilities and prepare and test fixes, shrinking the time between disclosure and remediation.</li>
+                <li><strong>Incident response:</strong> AI supports triage, investigation and reporting during security incidents. People make the decisions.</li>
+              </ol>
+              <p><em>What you get:</em> attacks detected earlier, vulnerabilities closed faster and incidents handled more quickly, so your defenses keep pace with automated attackers while your team stays in control.</p>
+            </details>
+          </dd>
           <dt>“How do we meet DORA and NIS2?”</dt>
-          <dd>Building on existing security and compliance processes rather than starting from scratch, in close cooperation with your legal counsel.</dd>
+          <dd>Building on existing security and compliance processes rather than starting from scratch, in close cooperation with your legal counsel.
+            <details>
+              <summary>Approach</summary>
+              <ol>
+                <li><strong>Scope:</strong> together with your legal counsel, establish whether and to what extent DORA or NIS2 applies to your company.</li>
+                <li><strong>Gap analysis:</strong> compare your existing policies and processes with the requirements. What works stays; only the gaps get closed.</li>
+                <li><strong>Close the gaps:</strong> typically incident reporting to authorities within fixed deadlines, risk management for ICT service providers, resilience testing, and management approval of the measures plus security training for management itself.</li>
+                <li><strong>Keep the evidence current:</strong> set up routines so you can show the supervisory authority at any time that the requirements are met.</li>
+              </ol>
+              <p><em>What you get:</em> clarity on which obligations apply to you, a plan that builds on what you already have, and evidence that holds up to supervisory review.</p>
+            </details>
+          </dd>
           <dt>“We had a security incident. Where do we stand now?”</dt>
           <dd>An independent assessment after an incident, with a prioritized plan to close the gaps.</dd>
           <dt>“We’re not sure whether we have a security problem.”</dt>
