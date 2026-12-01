@@ -334,6 +334,13 @@ dl { margin: 0 0 1.2em; }
 dt { font-weight: 600; margin-top: 1em; }
 dd { margin: 0.2em 0 0; }
 
+/* expandable approach under a typical request */
+details { margin: 0.5em 0 0.2em; }
+summary { cursor: pointer; color: var(--muted); width: fit-content; }
+summary:hover, details[open] > summary { color: var(--fg); }
+details > ol { margin: 0.6em 0 0.8em; }
+details > p { margin: 0 0 0.6em; }
+
 /* tables */
 
 table {
