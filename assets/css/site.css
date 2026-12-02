@@ -104,6 +104,15 @@ a {
 
 a:hover { color: var(--muted); }
 
+/* links inside running text are underlined so they can be recognized */
+.page p a, .page li a, .page dd a, .post-content a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: var(--muted);
+}
+.page p a:hover, .page li a:hover, .page dd a:hover, .post-content a:hover { text-decoration-color: currentColor; }
+
 :focus-visible {
   outline: 2px solid var(--fg);
   outline-offset: 2px;
