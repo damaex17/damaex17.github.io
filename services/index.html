@@ -50,18 +50,35 @@
         <h1 class="page-title">Leistungen</h1>
         <p><strong>Cybersicherheit im KI-Zeitalter. Für regulierte, schnell wachsende Unternehmen.</strong></p>
         <p>Ich arbeite vor allem mit Banken und Fintechs, Versicherungen, Unternehmen des Gesundheitswesens und SaaS-Anbietern. Aufsicht, Prüfer und Großkunden erwarten von ihnen Sicherheit, die sich nachweisen lässt. Ich weiß, welche Belege Prüfer sehen wollen und was ein Entwicklungsteam im Alltag mitträgt. Mein Ziel ist Sicherheit, die einer Prüfung standhält und in der Praxis funktioniert.</p>
-        <p>KI verändert beide Seiten: Ihre Teams setzen sie schneller ein, als Richtlinien folgen können, und Angreifer <a href="/2026/ai-as-an-attacker/">automatisieren damit ihre Angriffe</a> (auf Englisch).</p>
+        <p>KI verändert beide Seiten: Angreifer automatisieren damit ihre Angriffe, und dieselbe Technik macht Ihre Abwehr schneller. Dazu kommt die Absicherung der KI, die Sie selbst einsetzen.</p>
         <p>Einen schnellen Einstieg bietet die Übersicht, <a href="/services/requests/">womit Unternehmen typischerweise zu mir kommen</a>.</p>
 
-        <h2>KI-Sicherheit</h2>
-        <p>Ich entwickle KI-Systeme für die Sicherheitsarbeit und betreibe sie produktiv. Ein Sprachmodell kann Anweisungen nicht zuverlässig von Daten unterscheiden. Sicherheit muss deshalb aus der Architektur rund um das Modell kommen.</p>
+        <h2>Wie KI Angriffe verändert</h2>
+        <p>Offensive Frameworks mit KI-Agenten automatisieren, wofür früher ein erfahrenes Team von Angreifern nötig war. Das verändert drei Dinge:</p>
         <ul>
-          <li><strong>Überwachung der Lieferkette:</strong> Agenten gleichen neue Schwachstellen und manipulierte Releases mit Ihrem Software-Inventar (SBOM) ab, prüfen, ob der betroffene Code erreichbar ist, und melden sich innerhalb weniger Stunden, oft bevor eine CVE vergeben ist.</li>
+          <li><strong>Tempo:</strong> Aus neu bekannt gewordenen Schwachstellen werden innerhalb von Stunden statt Wochen funktionierende Angriffe. Patch-Zyklen von mehreren Wochen halten damit nicht mehr Schritt.</li>
+          <li><strong>Jede Lücke wird gefunden:</strong> Automatisierte Angreifer scannen und testen alles, was sie erreichen. Klein oder unbekannt zu sein schützt nicht mehr, ein vergessenes System oder alte Zugangsdaten genügen.</li>
+          <li><strong>Kein Fachwissen nötig:</strong> Das Angriffswissen liefert das Framework. Angriffe, für die man früher Spezialisten brauchte, stehen heute jedem offen.</li>
+        </ul>
+        <p>Die Abwehr muss im selben Tempo und in derselben Breite arbeiten. Mehr dazu in meinem Artikel <a href="/2026/ai-as-an-attacker/">„AI as an attacker: agentic offensive frameworks“</a> (auf Englisch).</p>
+
+        <h2>Abwehr mit KI</h2>
+        <p>Ich entwickle KI-Systeme für die Sicherheitsarbeit und betreibe sie produktiv. Richtig eingesetzt, gibt KI Ihrem Team das Tempo und die Abdeckung, die automatisierte Angreifer längst haben. Die Entscheidungen treffen weiterhin Menschen.</p>
+        <ul>
+          <li><strong>Automatisierte Log-Analyse und Vorsortierung von Alarmen:</strong> KI wertet Logs über Systeme und Cloud hinweg aus, erkennt Muster, die festen Regeln entgehen, und sortiert Alarme vor, sodass sich Ihr Team auf das Wesentliche konzentriert.</li>
+          <li><strong>Unterstützung beim Patchen:</strong> Agenten gleichen neue Schwachstellen und manipulierte Releases mit Ihrem Software-Inventar (SBOM) ab, prüfen, ob der betroffene Code erreichbar ist, und melden sich innerhalb weniger Stunden, oft bevor eine CVE vergeben ist. Anschließend hilft KI, Korrekturen vorzubereiten und zu testen, sodass die Zeit bis zur Behebung schrumpft.</li>
+          <li><strong>KI-gestützte Code-Analyse:</strong> KI-Reviews in der Pipeline finden Schwachstellen vor dem Merge und schlagen Korrekturen vor, ergänzend zu bestehenden Scannern.</li>
+          <li><strong>Sich selbst zuerst angreifen:</strong> Mit denselben KI-Werkzeugen, die auch Angreifer nutzen, suche ich unter kontrollierten Bedingungen Ihre Lücken, bevor es jemand anderes tut.</li>
+          <li><strong>Schnellere Incident Response:</strong> KI unterstützt bei Einordnung, Untersuchung und Berichten zu Sicherheitsvorfällen.</li>
+        </ul>
+
+        <h2>Ihre eigene KI absichern</h2>
+        <p>Ein Sprachmodell kann Anweisungen nicht zuverlässig von Daten unterscheiden. Sicherheit muss deshalb aus der Architektur rund um das Modell kommen.</p>
+        <ul>
           <li><strong>MCP-Server:</strong> Entwicklung und Prüfung von Servern, die Ihr Produkt für KI-Agenten öffnen, mit Zugriffstokens, die nur für Ihren Server gelten und nie an Ihre Backend-APIs weitergereicht werden, Berechtigungen pro Tool und Mandant, Rate Limits und lückenlosem Nachweis jedes Aufrufs.</li>
           <li><strong>Sichere Entwicklung von KI-Agenten:</strong> Ein Agent, der Zugriff auf private Daten hat, nicht vertrauenswürdige Inhalte verarbeitet und Daten nach außen senden kann (die „Lethal Trifecta“), lässt sich per Prompt Injection gegen Sie wenden. Ich entwerfe Agenten so, dass diese drei Eigenschaften nie im selben Kontext zusammenkommen, mit eng begrenzten, kurzlebigen Zugangsdaten und menschlicher Freigabe für unumkehrbare Aktionen.</li>
           <li><strong>Evaluierung vor dem Produktivgang:</strong> Messbare Tests aus realen Aufgaben und bekannten Angriffen, einschließlich indirekter Injection, die bei jeder Änderung an Modell, Prompt oder Tools erneut laufen.</li>
           <li><strong>KI-generierter Code:</strong> Dasselbe Review und dieselbe Pipeline wie für jeden Code, Prüfungen auf erfundene Abhängigkeiten und Secrets sowie Coding-Agenten in einer Sandbox ohne produktive Zugangsdaten.</li>
-          <li><strong>KI-gestützte Abwehr:</strong> KI für Angriffserkennung, Vorsortierung von Alarmen und Code-Review, am Perimeter, über Systeme und Cloud hinweg und in der sicheren Softwareentwicklung.</li>
           <li><strong>KI-Governance:</strong> Regeln, welche KI-Werkzeuge auf welche Daten zugreifen dürfen, Prüfung der Anbieter und eine Richtlinie, die Mitarbeitende tatsächlich lesen.</li>
         </ul>
         <p>Es geht nicht darum, KI auszubremsen, sondern sie dort einzusetzen, wo sie etwas bewirkt, mit Risiken, die für alle Beteiligten transparent sind. Mehr dazu in meinem Artikel <a href="/2025/ai-must-do-adoption/">„AI Is Here. Security Can’t Wait!“</a> (auf Englisch).</p>
@@ -108,18 +125,35 @@
         <h1 class="page-title">Services</h1>
         <p><strong>Cybersecurity in the age of AI. For regulated, fast-growing companies.</strong></p>
         <p>I work mainly with banks and fintechs, insurers, healthcare companies and SaaS providers. Their regulators, auditors and enterprise customers expect security they can demonstrate. I know what evidence auditors look for and what an engineering team will actually adopt. My goal is security that stands up to an audit and works in practice.</p>
-        <p>AI is changing both sides: your teams adopt it faster than policies can follow, and attackers <a href="/2026/ai-as-an-attacker/">use it to automate their attacks</a>.</p>
+        <p>AI is changing both sides: attackers use it to automate their attacks, and the same technology makes your defenses faster. On top of that, the AI you deploy yourself has to be secured.</p>
         <p>For a quick start, see <a href="/services/requests/">what companies typically ask me for</a>.</p>
 
-        <h2>AI security</h2>
-        <p>I build AI systems for security work and run them in production. A language model cannot reliably tell instructions apart from data, so security has to come from the architecture around it.</p>
+        <h2>How AI is changing attacks</h2>
+        <p>Agentic offensive frameworks automate what used to take a skilled team of attackers. That changes three things:</p>
         <ul>
-          <li><strong>Supply chain monitoring:</strong> agents that match new vulnerabilities and compromised releases against your software inventory (SBOM), check whether the affected code is reachable, and alert your team within hours, often before a CVE is assigned.</li>
+          <li><strong>Speed:</strong> newly disclosed vulnerabilities turn into working attacks within hours, not weeks. Patch cycles measured in weeks can no longer keep up.</li>
+          <li><strong>Every gap gets found:</strong> automated attackers scan and test everything they can reach. Being small or unknown no longer protects you, and a forgotten system or an old credential is enough.</li>
+          <li><strong>No expertise needed:</strong> the framework supplies the attack knowledge. Attacks that used to require specialists are now open to anyone.</li>
+        </ul>
+        <p>Defenses have to work at the same speed and scale. More in my article <a href="/2026/ai-as-an-attacker/">“AI as an attacker: agentic offensive frameworks”</a>.</p>
+
+        <h2>Defending with AI</h2>
+        <p>I build AI systems for security work and run them in production. Used well, AI gives your team the speed and coverage that automated attackers already have, while people still make the decisions.</p>
+        <ul>
+          <li><strong>Automated log analysis and alert triage:</strong> AI analyzes logs across systems and cloud, recognizes patterns that fixed rules miss and sorts alerts, so your team can focus on what matters.</li>
+          <li><strong>Patching support:</strong> agents match new vulnerabilities and compromised releases against your software inventory (SBOM), check whether the affected code is reachable, and alert your team within hours, often before a CVE is assigned. AI then helps prepare and test fixes, shrinking the time to remediation.</li>
+          <li><strong>AI code analysis:</strong> AI-supported review in the pipeline finds vulnerabilities before merge and suggests fixes, alongside your existing scanners.</li>
+          <li><strong>Attack yourself first:</strong> using the same kind of AI tools attackers use, under controlled conditions, I look for your gaps before someone else does.</li>
+          <li><strong>Faster incident response:</strong> AI supports triage, investigation and reporting during security incidents.</li>
+        </ul>
+
+        <h2>Securing your own AI</h2>
+        <p>A language model cannot reliably tell instructions apart from data, so security has to come from the architecture around it.</p>
+        <ul>
           <li><strong>MCP servers:</strong> building and reviewing servers that open your product to AI agents, with access tokens that are valid only for your server and never passed through to your backend APIs, authorization per tool and per tenant, rate limits and a complete audit trail.</li>
           <li><strong>Secure development of AI agents:</strong> an agent that has access to private data, processes untrusted content and can send data out (the “lethal trifecta”) can be turned against you through prompt injection. I design agents so that these three never meet in the same context, with narrowly scoped, short-lived credentials and human approval for actions that cannot be undone.</li>
           <li><strong>Evaluation before go-live:</strong> measured tests built from real tasks and known attacks, including indirect injection, that run again with every change to the model, prompt or tools.</li>
           <li><strong>Controls for AI-written code:</strong> the same review and pipeline as any other code, checks for hallucinated dependencies and secrets, and coding agents in a sandbox with no production credentials.</li>
-          <li><strong>AI-powered defenses:</strong> AI-assisted threat detection, alert triage and code review, at the perimeter, across systems and cloud, and in secure software development.</li>
           <li><strong>AI governance:</strong> rules on which AI tools may access which data, vendor review, and a policy your staff will actually read.</li>
         </ul>
         <p>The point is not to slow AI down, but to use it where it makes a real difference, with risks that are transparent to all stakeholders. More in my article <a href="/2025/ai-must-do-adoption/">“AI Is Here. Security Can’t Wait!”</a></p>
