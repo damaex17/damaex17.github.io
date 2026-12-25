@@ -337,6 +337,34 @@ html[data-lang="en"] body [lang="de"] { display: none !important; }
 
 .center { text-align: center; }
 
+/* tiles: linked overview cards */
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin: 0 0 1.5em;
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 1.25rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  transition: border-color 0.15s;
+}
+
+.tile:hover { color: inherit; border-color: var(--fg); }
+
+.tile .tile-title { margin: 0 0 0.75rem; }
+
+.tile ul { margin: 0 0 1rem; color: var(--muted); }
+.tile li { margin: 0.15em 0; }
+
+.tile-more { margin-top: auto; font-weight: 600; }
+.tile:hover .tile-more { text-decoration: underline; text-underline-offset: 0.18em; }
+
 /* definition lists */
 
 dl { margin: 0 0 1.2em; }
