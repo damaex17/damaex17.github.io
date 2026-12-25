@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cybersecurity in the age of AI | inversegravity.net</title>
+  <meta name="description" content="Cybersecurity in the age of AI: how AI changes attacks, defending with AI (log analysis, patching, code analysis), securing your own AI, AWS security and incident response.">
+  <link rel="canonical" href="https://inversegravity.net/services/cybersecurity/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inversegravity.net/services/cybersecurity/">
+  <meta property="og:title" content="cybersecurity in the age of AI | inversegravity.net">
+  <meta property="og:description" content="Cybersecurity in the age of AI: how AI changes attacks, defending with AI (log analysis, patching, code analysis), securing your own AI, AWS security and incident response.">
+  <meta property="og:site_name" content="Maximilian Weber">
+  <meta property="og:image" content="https://inversegravity.net/assets/images/inversegravity_og.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="inversegravityN">
+  <meta name="twitter:title" content="cybersecurity in the age of AI | inversegravity.net">
+  <meta name="twitter:description" content="Cybersecurity in the age of AI: how AI changes attacks, defending with AI (log analysis, patching, code analysis), securing your own AI, AWS security and incident response.">
+  <meta name="twitter:image" content="https://inversegravity.net/assets/images/inversegravity_twitter.png">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js"></script>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="site-header">
+      <a class="brand" href="/">inversegravity<span>.net</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/services/" aria-current="page"><span lang="de">leistungen</span><span lang="en">services</span></a>
+        <a href="/about/"><span lang="de">über mich</span><span lang="en">about</span></a>
+        <span class="controls">
+          <span class="lang-switch">
+            <button type="button" data-set-lang="en" aria-pressed="true">en</button>
+            <span class="sep">/</span>
+            <button type="button" data-set-lang="de" aria-pressed="false">de</button>
+          </span>
+          <button type="button" class="theme-toggle" aria-label="Toggle theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          </button>
+        </span>
+      </nav>
+    </header>
+
+    <main class="page">
+      <article lang="de">
+        <h1 class="page-title">Cybersicherheit im KI-Zeitalter</h1>
+        <p><strong>KI verändert beide Seiten: Angreifer automatisieren damit ihre Angriffe, und dieselbe Technik macht Ihre Abwehr schneller.</strong> Dazu kommt die Absicherung der KI, die Sie selbst einsetzen.</p>
+
+        <h2>Wie KI Angriffe verändert</h2>
+        <p>Offensive Frameworks mit KI-Agenten automatisieren, wofür früher ein erfahrenes Team von Angreifern nötig war. Das verändert drei Dinge:</p>
+        <ul>
+          <li><strong>Tempo:</strong> Aus neu bekannt gewordenen Schwachstellen werden innerhalb von Stunden statt Wochen funktionierende Angriffe. Patch-Zyklen von mehreren Wochen halten damit nicht mehr Schritt.</li>
+          <li><strong>Jede Lücke wird gefunden:</strong> Automatisierte Angreifer scannen und testen alles, was sie erreichen. Klein oder unbekannt zu sein schützt nicht mehr, ein vergessenes System oder alte Zugangsdaten genügen.</li>
+          <li><strong>Kein Fachwissen nötig:</strong> Das Angriffswissen liefert das Framework. Angriffe, für die man früher Spezialisten brauchte, stehen heute jedem offen.</li>
+        </ul>
+        <p>Die Abwehr muss im selben Tempo und in derselben Breite arbeiten. Mehr dazu in meinem Artikel <a href="/2026/ai-as-an-attacker/">„AI as an attacker: agentic offensive frameworks“</a> (auf Englisch).</p>
+
+        <h2>Abwehr mit KI</h2>
+        <p>Ich entwickle KI-Systeme für die Sicherheitsarbeit und betreibe sie produktiv. Richtig eingesetzt, gibt KI Ihrem Team das Tempo und die Abdeckung, die automatisierte Angreifer längst haben. Die Entscheidungen treffen weiterhin Menschen.</p>
+        <ul>
+          <li><strong>Automatisierte Log-Analyse und Vorsortierung von Alarmen:</strong> KI wertet Logs über Systeme und Cloud hinweg aus, erkennt Muster, die festen Regeln entgehen, und sortiert Alarme vor, sodass sich Ihr Team auf das Wesentliche konzentriert.</li>
+          <li><strong>Unterstützung beim Patchen:</strong> Agenten gleichen neue Schwachstellen und manipulierte Releases mit Ihrem Software-Inventar (SBOM) ab, prüfen, ob der betroffene Code erreichbar ist, und melden sich innerhalb weniger Stunden, oft bevor eine CVE vergeben ist. Anschließend hilft KI, Korrekturen vorzubereiten und zu testen, sodass die Zeit bis zur Behebung schrumpft.</li>
+          <li><strong>KI-gestützte Code-Analyse:</strong> KI-Reviews in der Pipeline finden Schwachstellen vor dem Merge und schlagen Korrekturen vor, ergänzend zu bestehenden Scannern.</li>
+          <li><strong>Sich selbst zuerst angreifen:</strong> Mit denselben KI-Werkzeugen, die auch Angreifer nutzen, suche ich unter kontrollierten Bedingungen Ihre Lücken, bevor es jemand anderes tut.</li>
+          <li><strong>Schnellere Incident Response:</strong> KI unterstützt bei Einordnung, Untersuchung und Berichten zu Sicherheitsvorfällen.</li>
+        </ul>
+
+        <h2>Ihre eigene KI absichern</h2>
+        <p>Ein Sprachmodell kann Anweisungen nicht zuverlässig von Daten unterscheiden. Sicherheit muss deshalb aus der Architektur rund um das Modell kommen.</p>
+        <ul>
+          <li><strong>MCP-Server:</strong> Entwicklung und Prüfung von Servern, die Ihr Produkt für KI-Agenten öffnen, mit Zugriffstokens, die nur für Ihren Server gelten und nie an Ihre Backend-APIs weitergereicht werden, Berechtigungen pro Tool und Mandant, Rate Limits und lückenlosem Nachweis jedes Aufrufs.</li>
+          <li><strong>Sichere Entwicklung von KI-Agenten:</strong> Ein Agent, der Zugriff auf private Daten hat, nicht vertrauenswürdige Inhalte verarbeitet und Daten nach außen senden kann (die „Lethal Trifecta“), lässt sich per Prompt Injection gegen Sie wenden. Ich entwerfe Agenten so, dass diese drei Eigenschaften nie im selben Kontext zusammenkommen, mit eng begrenzten, kurzlebigen Zugangsdaten und menschlicher Freigabe für unumkehrbare Aktionen.</li>
+          <li><strong>Evaluierung vor dem Produktivgang:</strong> Messbare Tests aus realen Aufgaben und bekannten Angriffen, einschließlich indirekter Injection, die bei jeder Änderung an Modell, Prompt oder Tools erneut laufen.</li>
+          <li><strong>KI-generierter Code:</strong> Dasselbe Review und dieselbe Pipeline wie für jeden Code, Prüfungen auf erfundene Abhängigkeiten und Secrets sowie Coding-Agenten in einer Sandbox ohne produktive Zugangsdaten.</li>
+          <li><strong>KI-Governance:</strong> Regeln, welche KI-Werkzeuge auf welche Daten zugreifen dürfen, Prüfung der Anbieter und eine Richtlinie, die Mitarbeitende tatsächlich lesen.</li>
+        </ul>
+        <p>Es geht nicht darum, KI auszubremsen, sondern sie dort einzusetzen, wo sie etwas bewirkt, mit Risiken, die für alle Beteiligten transparent sind. Mehr dazu in meinem Artikel <a href="/2025/ai-must-do-adoption/">„AI Is Here. Security Can’t Wait!“</a> (auf Englisch).</p>
+
+        <h2>Cloud, Incident Response und Awareness</h2>
+        <ul>
+          <li><strong>Cloud-Sicherheit in AWS:</strong> Kontenstruktur, Berechtigungen, Logging und sichere Entwicklungsprozesse (SSDLC, DevSecOps).</li>
+          <li><strong>Incident Response:</strong> ein erprobter Notfallplan mit Planspielen, eine unabhängige Bewertung mit priorisiertem Plan nach einem Vorfall und eine Untersuchung, wenn unklar ist, ob überhaupt etwas passiert ist.</li>
+          <li><strong>Security Awareness und Phishing-Simulationen:</strong> Regelmäßige Simulationen und Schulungen, die auf die Angriffe zugeschnitten sind, mit denen Ihre Mitarbeitenden am ehesten konfrontiert werden.</li>
+        </ul>
+
+        <h2>Beispiele aus meiner Arbeit</h2>
+        <dl>
+          <dt>Sicherheitsbewertung nach einem Ransomware-Vorfall</dt>
+          <dd>Für ein mittelständisches Dienstleistungsunternehmen: Bewertung anhand einer anerkannten Sicherheits-Baseline, priorisierte Risiken und ein Bericht, der mit schnell umsetzbaren Maßnahmen beginnt und einen längerfristigen Plan aufzeigt, vorgestellt vor der Geschäftsführung.</dd>
+          <dt>Zugeschnittenes Phishing-Awareness-Training</dt>
+          <dd>Für die gesamte Belegschaft eines produzierenden Unternehmens: Der Phish-Prone-Prozentsatz (der Anteil der Mitarbeitenden, die auf einen simulierten Angriff hereinfallen) sank unter den Branchen-Benchmark der Fertigungsindustrie von 24&nbsp;%. Grundlage waren regelmäßige Phishing-Simulationen und ein Training, das sich an den Angriffen orientiert, mit denen die Belegschaft am ehesten konfrontiert ist, damit sie verdächtige Nachrichten im Arbeitsalltag erkennt und meldet.</dd>
+        </dl>
+
+        <p>Wie die Zusammenarbeit aussehen kann, als externer CISO, im Projekt oder im Workshop, steht unter <a href="/services/">Leistungen</a>. Für Zertifizierung und Regulierung siehe <a href="/services/compliance/">Compliance und Zertifizierung</a>. Schreiben Sie mir gern an <a href="mailto:inversegravity.net@gmail.com">inversegravity.net@gmail.com</a>.</p>
+      </article>
+
+      <article lang="en">
+        <h1 class="page-title">Cybersecurity in the age of AI</h1>
+        <p><strong>AI is changing both sides: attackers use it to automate their attacks, and the same technology makes your defenses faster.</strong> On top of that, the AI you deploy yourself has to be secured.</p>
+
+        <h2>How AI is changing attacks</h2>
+        <p>Agentic offensive frameworks automate what used to take a skilled team of attackers. That changes three things:</p>
+        <ul>
+          <li><strong>Speed:</strong> newly disclosed vulnerabilities turn into working attacks within hours, not weeks. Patch cycles measured in weeks can no longer keep up.</li>
+          <li><strong>Every gap gets found:</strong> automated attackers scan and test everything they can reach. Being small or unknown no longer protects you, and a forgotten system or an old credential is enough.</li>
+          <li><strong>No expertise needed:</strong> the framework supplies the attack knowledge. Attacks that used to require specialists are now open to anyone.</li>
+        </ul>
+        <p>Defenses have to work at the same speed and scale. More in my article <a href="/2026/ai-as-an-attacker/">“AI as an attacker: agentic offensive frameworks”</a>.</p>
+
+        <h2>Defending with AI</h2>
+        <p>I build AI systems for security work and run them in production. Used well, AI gives your team the speed and coverage that automated attackers already have, while people still make the decisions.</p>
+        <ul>
+          <li><strong>Automated log analysis and alert triage:</strong> AI analyzes logs across systems and cloud, recognizes patterns that fixed rules miss and sorts alerts, so your team can focus on what matters.</li>
+          <li><strong>Patching support:</strong> agents match new vulnerabilities and compromised releases against your software inventory (SBOM), check whether the affected code is reachable, and alert your team within hours, often before a CVE is assigned. AI then helps prepare and test fixes, shrinking the time to remediation.</li>
+          <li><strong>AI code analysis:</strong> AI-supported review in the pipeline finds vulnerabilities before merge and suggests fixes, alongside your existing scanners.</li>
+          <li><strong>Attack yourself first:</strong> using the same kind of AI tools attackers use, under controlled conditions, I look for your gaps before someone else does.</li>
+          <li><strong>Faster incident response:</strong> AI supports triage, investigation and reporting during security incidents.</li>
+        </ul>
+
+        <h2>Securing your own AI</h2>
+        <p>A language model cannot reliably tell instructions apart from data, so security has to come from the architecture around it.</p>
+        <ul>
+          <li><strong>MCP servers:</strong> building and reviewing servers that open your product to AI agents, with access tokens that are valid only for your server and never passed through to your backend APIs, authorization per tool and per tenant, rate limits and a complete audit trail.</li>
+          <li><strong>Secure development of AI agents:</strong> an agent that has access to private data, processes untrusted content and can send data out (the “lethal trifecta”) can be turned against you through prompt injection. I design agents so that these three never meet in the same context, with narrowly scoped, short-lived credentials and human approval for actions that cannot be undone.</li>
+          <li><strong>Evaluation before go-live:</strong> measured tests built from real tasks and known attacks, including indirect injection, that run again with every change to the model, prompt or tools.</li>
+          <li><strong>Controls for AI-written code:</strong> the same review and pipeline as any other code, checks for hallucinated dependencies and secrets, and coding agents in a sandbox with no production credentials.</li>
+          <li><strong>AI governance:</strong> rules on which AI tools may access which data, vendor review, and a policy your staff will actually read.</li>
+        </ul>
+        <p>The point is not to slow AI down, but to use it where it makes a real difference, with risks that are transparent to all stakeholders. More in my article <a href="/2025/ai-must-do-adoption/">“AI Is Here. Security Can’t Wait!”</a></p>
+
+        <h2>Cloud, incident response and awareness</h2>
+        <ul>
+          <li><strong>AWS cloud security:</strong> account structure, access management, logging and secure development processes (SSDLC, DevSecOps).</li>
+          <li><strong>Incident response:</strong> a tested response plan with tabletop exercises, an independent assessment with a prioritized plan after an incident, and an investigation when you’re not sure whether something happened at all.</li>
+          <li><strong>Security awareness and phishing simulations:</strong> regular simulations and training built around the attacks your staff are most likely to face.</li>
+        </ul>
+
+        <h2>Examples of my work</h2>
+        <dl>
+          <dt>Security assessment after a ransomware incident</dt>
+          <dd>For a mid-sized services company: an assessment against a recognized security baseline, ranked risks, and a report that starts with quick wins and sets out a longer-term plan, walked through with management.</dd>
+          <dt>Tailored phishing awareness training</dt>
+          <dd>For the whole workforce of a manufacturing company: the phish-prone percentage (the share of employees who fall for a simulated attack) dropped below the manufacturing industry benchmark of 24%. The basis was regular phishing simulations and a training built around the attacks the employees are most likely to face, so they learn to recognize and report suspicious messages in their day-to-day work.</dd>
+        </dl>
+
+        <p>For ways to work together, as a fractional CISO, in a project or in a workshop, see <a href="/services/">services</a>. For certification and regulation, see <a href="/services/compliance/">compliance and certification</a>. You can reach me at <a href="mailto:inversegravity.net@gmail.com">inversegravity.net@gmail.com</a>.</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">&copy; 2026 Maximilian Weber · <a href="/privacy/"><span lang="de">datenschutz</span><span lang="en">privacy</span></a></footer>
+  </div>
+</body>
+</html>
